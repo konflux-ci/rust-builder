@@ -165,20 +165,20 @@ arches:
     name: git-core-doc
     evr: 2.52.1-1.el10_3
     sourcerpm: git-2.52.1-1.el10_3.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/g/glibc-devel-2.39-147.el10_3.2.aarch64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/g/glibc-devel-2.39-147.el10_3.3.aarch64.rpm
     repoid: ubi-10-for-aarch64-appstream-rpms
-    size: 593775
-    checksum: sha256:c192f247beda59d2b7783e8eb3e2940c49142583e806ef609ebbd98782cae732
+    size: 593742
+    checksum: sha256:aeee06981988b7de0e79e81d968d814d2364234d5739900074ba6312b1aedbfa
     name: glibc-devel
-    evr: 2.39-147.el10_3.2
-    sourcerpm: glibc-2.39-147.el10_3.2.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/k/kernel-headers-6.12.0-264.25.1.el10_3.aarch64.rpm
+    evr: 2.39-147.el10_3.3
+    sourcerpm: glibc-2.39-147.el10_3.3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/k/kernel-headers-6.12.0-264.28.1.el10_3.aarch64.rpm
     repoid: ubi-10-for-aarch64-appstream-rpms
-    size: 3585781
-    checksum: sha256:2981e13e7ad1c7887a4375d543ea75bbae514abfe3f7e33495bb03c93c898118
+    size: 3647861
+    checksum: sha256:250e9ead3225f43d24f9cb75edc40fa884cc736557058a5f63225c89cc299d01
     name: kernel-headers
-    evr: 6.12.0-264.25.1.el10_3
-    sourcerpm: kernel-6.12.0-264.25.1.el10_3.src.rpm
+    evr: 6.12.0-264.28.1.el10_3
+    sourcerpm: kernel-6.12.0-264.28.1.el10_3.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/l/libasan-14.4.1-5.el10_3.aarch64.rpm
     repoid: ubi-10-for-aarch64-appstream-rpms
     size: 534497
@@ -312,41 +312,41 @@ arches:
     name: ncurses-devel
     evr: 6.4-15.20240127.el10_1
     sourcerpm: ncurses-6.4-15.20240127.el10_1.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/n/nodejs-22.23.5-1.el10_3.aarch64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/n/nodejs-22.24.0-1.el10_3.aarch64.rpm
     repoid: ubi-10-for-aarch64-appstream-rpms
-    size: 60652
-    checksum: sha256:13f7fdd2556416dca65af579b11751a449d77706424f92a02c8921d3bc46b0d2
+    size: 60790
+    checksum: sha256:4eb376bf6ca014532d02a8f5a3864220efd0a3b26e78f6c30ec57232a29459df
     name: nodejs
-    evr: 1:22.23.5-1.el10_3
-    sourcerpm: nodejs22-22.23.5-1.el10_3.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/n/nodejs-docs-22.23.5-1.el10_3.noarch.rpm
+    evr: 1:22.24.0-1.el10_3
+    sourcerpm: nodejs22-22.24.0-1.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/n/nodejs-docs-22.24.0-1.el10_3.noarch.rpm
     repoid: ubi-10-for-aarch64-appstream-rpms
-    size: 9717268
-    checksum: sha256:e5000d2c27c501ccf41b69c1a70b33554b1af6aa7b49a9d1ee1a10bff2ef9423
+    size: 9731730
+    checksum: sha256:a3d5734f3a42c9fc9adc739c974987d9c5389ab3d8d19e920c528592ac1a54d8
     name: nodejs-docs
-    evr: 1:22.23.5-1.el10_3
-    sourcerpm: nodejs22-22.23.5-1.el10_3.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/n/nodejs-full-i18n-22.23.5-1.el10_3.aarch64.rpm
+    evr: 1:22.24.0-1.el10_3
+    sourcerpm: nodejs22-22.24.0-1.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/n/nodejs-full-i18n-22.24.0-1.el10_3.aarch64.rpm
     repoid: ubi-10-for-aarch64-appstream-rpms
-    size: 9305387
-    checksum: sha256:f679c0943e806da4d37c8f4498636fd8b640352b9f72b793878ca1c847067dcc
+    size: 9305221
+    checksum: sha256:0d07a85b625aab1961c72eef04038c8851fb2de85458709a07d2fcf5bdaf5034
     name: nodejs-full-i18n
-    evr: 1:22.23.5-1.el10_3
-    sourcerpm: nodejs22-22.23.5-1.el10_3.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/n/nodejs-libs-22.23.5-1.el10_3.aarch64.rpm
+    evr: 1:22.24.0-1.el10_3
+    sourcerpm: nodejs22-22.24.0-1.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/n/nodejs-libs-22.24.0-1.el10_3.aarch64.rpm
     repoid: ubi-10-for-aarch64-appstream-rpms
-    size: 19684680
-    checksum: sha256:c489207d38fe3e9bfb49b42b0c4c0f403c0280716b0969b2cc747bca0e241687
+    size: 19727392
+    checksum: sha256:63c18e48d88b22e1840a1fcb8d14ffca33751dc0a1a93a317097582ff8bc8e20
     name: nodejs-libs
-    evr: 1:22.23.5-1.el10_3
-    sourcerpm: nodejs22-22.23.5-1.el10_3.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/n/nodejs-npm-10.9.9-1.22.23.5.1.el10_3.aarch64.rpm
+    evr: 1:22.24.0-1.el10_3
+    sourcerpm: nodejs22-22.24.0-1.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/n/nodejs-npm-10.9.9-1.22.24.0.1.el10_3.aarch64.rpm
     repoid: ubi-10-for-aarch64-appstream-rpms
-    size: 2630815
-    checksum: sha256:f394fd3274d0cbcd16a60165f15274f4fbcada44ce46b010dde772f10844f753
+    size: 2630615
+    checksum: sha256:40b1d6aecec56083bc83e802820aff2e02a788ded1da9803a1497b2a07582b94
     name: nodejs-npm
-    evr: 1:10.9.9-1.22.23.5.1.el10_3
-    sourcerpm: nodejs22-22.23.5-1.el10_3.src.rpm
+    evr: 1:10.9.9-1.22.24.0.1.el10_3
+    sourcerpm: nodejs22-22.24.0-1.el10_3.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/o/openssl-devel-3.5.10-1.el10_3.aarch64.rpm
     repoid: ubi-10-for-aarch64-appstream-rpms
     size: 4457295
@@ -1039,12 +1039,12 @@ arches:
     checksum: sha256:135fd5b51dddfc10debd57e1b818df5e852e073b4840c47e269a396a831f52c9
     name: llvm
     evr: 22.1.8-1.el10
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/n/nodejs22-22.23.5-1.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/n/nodejs22-22.24.0-1.el10_3.src.rpm
     repoid: ubi-10-for-aarch64-appstream-source-rpms
-    size: 95564622
-    checksum: sha256:4f264f8b2b181ba3f94dd317bf8dab5feecb5a1231feefaab36e07550ae2f42f
+    size: 98456410
+    checksum: sha256:58fdfd6fc97bffca79f3f60ddfb919dfe1f2c574ff7e2a46addf5be356370650
     name: nodejs22
-    evr: 1:22.23.5-1.el10_3
+    evr: 1:22.24.0-1.el10_3
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-5.40.2-515.el10_2.src.rpm
     repoid: ubi-10-for-aarch64-appstream-source-rpms
     size: 14309759
@@ -1303,12 +1303,12 @@ arches:
     checksum: sha256:245174acca5e854ce75e50d6af712616372ec72d406913eaca635d7d759cc1ad
     name: gcc
     evr: 14.4.1-5.el10_3
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/source/SRPMS/Packages/g/glibc-2.39-147.el10_3.2.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/source/SRPMS/Packages/g/glibc-2.39-147.el10_3.3.src.rpm
     repoid: ubi-10-for-aarch64-baseos-source-rpms
-    size: 21760665
-    checksum: sha256:40803750eb88f5d1f49561f58cbe1be40086ae08d87375ee05007ec398451497
+    size: 21761905
+    checksum: sha256:4935a7a0cfdfff2709627ee161734e44c51f412909faeca079e5316f8349a532
     name: glibc
-    evr: 2.39-147.el10_3.2
+    evr: 2.39-147.el10_3.3
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/source/SRPMS/Packages/g/groff-1.23.0-10.el10.src.rpm
     repoid: ubi-10-for-aarch64-baseos-source-rpms
     size: 7488146
@@ -1575,20 +1575,20 @@ arches:
     name: git-core-doc
     evr: 2.52.1-1.el10_3
     sourcerpm: git-2.52.1-1.el10_3.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/appstream/os/Packages/g/glibc-devel-2.39-147.el10_3.2.ppc64le.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/appstream/os/Packages/g/glibc-devel-2.39-147.el10_3.3.ppc64le.rpm
     repoid: ubi-10-for-ppc64le-appstream-rpms
-    size: 603730
-    checksum: sha256:dfe4b2510d37106784c54b3f7c06dd45cfe14b8f620628bdd67d372886341f15
+    size: 603778
+    checksum: sha256:dd2a7d375b2e54e0729fc363b476fedb70c502aed8901d593f19e6f86a1f300a
     name: glibc-devel
-    evr: 2.39-147.el10_3.2
-    sourcerpm: glibc-2.39-147.el10_3.2.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/appstream/os/Packages/k/kernel-headers-6.12.0-264.25.1.el10_3.ppc64le.rpm
+    evr: 2.39-147.el10_3.3
+    sourcerpm: glibc-2.39-147.el10_3.3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/appstream/os/Packages/k/kernel-headers-6.12.0-264.28.1.el10_3.ppc64le.rpm
     repoid: ubi-10-for-ppc64le-appstream-rpms
-    size: 3605373
-    checksum: sha256:ce743bd606e0f99fdcbcba8f6088eab832605cabf98cc75119df8f8a7deadb13
+    size: 3667473
+    checksum: sha256:d16caba4c5e6f06c673b55a4e630bd1b6c6e0c8023e84b0c6873946c3459679f
     name: kernel-headers
-    evr: 6.12.0-264.25.1.el10_3
-    sourcerpm: kernel-6.12.0-264.25.1.el10_3.src.rpm
+    evr: 6.12.0-264.28.1.el10_3
+    sourcerpm: kernel-6.12.0-264.28.1.el10_3.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/appstream/os/Packages/l/libasan-14.4.1-5.el10_3.ppc64le.rpm
     repoid: ubi-10-for-ppc64le-appstream-rpms
     size: 543218
@@ -1722,41 +1722,41 @@ arches:
     name: ncurses-devel
     evr: 6.4-15.20240127.el10_1
     sourcerpm: ncurses-6.4-15.20240127.el10_1.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/appstream/os/Packages/n/nodejs-22.23.5-1.el10_3.ppc64le.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/appstream/os/Packages/n/nodejs-22.24.0-1.el10_3.ppc64le.rpm
     repoid: ubi-10-for-ppc64le-appstream-rpms
-    size: 60527
-    checksum: sha256:511937c2d2fdb4d794c4567baa5ad9e5b94bdc21f4d9c67a04e27666a6d44a0f
+    size: 60727
+    checksum: sha256:7f810bbe6a07d9b524637bcde4817a6a26fa2c1c31079a9fbb17f22316d262db
     name: nodejs
-    evr: 1:22.23.5-1.el10_3
-    sourcerpm: nodejs22-22.23.5-1.el10_3.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/appstream/os/Packages/n/nodejs-docs-22.23.5-1.el10_3.noarch.rpm
+    evr: 1:22.24.0-1.el10_3
+    sourcerpm: nodejs22-22.24.0-1.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/appstream/os/Packages/n/nodejs-docs-22.24.0-1.el10_3.noarch.rpm
     repoid: ubi-10-for-ppc64le-appstream-rpms
-    size: 9717268
-    checksum: sha256:e5000d2c27c501ccf41b69c1a70b33554b1af6aa7b49a9d1ee1a10bff2ef9423
+    size: 9731730
+    checksum: sha256:a3d5734f3a42c9fc9adc739c974987d9c5389ab3d8d19e920c528592ac1a54d8
     name: nodejs-docs
-    evr: 1:22.23.5-1.el10_3
-    sourcerpm: nodejs22-22.23.5-1.el10_3.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/appstream/os/Packages/n/nodejs-full-i18n-22.23.5-1.el10_3.ppc64le.rpm
+    evr: 1:22.24.0-1.el10_3
+    sourcerpm: nodejs22-22.24.0-1.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/appstream/os/Packages/n/nodejs-full-i18n-22.24.0-1.el10_3.ppc64le.rpm
     repoid: ubi-10-for-ppc64le-appstream-rpms
-    size: 9305387
-    checksum: sha256:e2357031d082874462357fcd7d20afa2d12530251fcd97e08dd9dcf2b2302e10
+    size: 9305221
+    checksum: sha256:d99c1761aed95f7cf1ef1947518a55cc6b4b9fcaf0282fc4db19c76e298a00f7
     name: nodejs-full-i18n
-    evr: 1:22.23.5-1.el10_3
-    sourcerpm: nodejs22-22.23.5-1.el10_3.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/appstream/os/Packages/n/nodejs-libs-22.23.5-1.el10_3.ppc64le.rpm
+    evr: 1:22.24.0-1.el10_3
+    sourcerpm: nodejs22-22.24.0-1.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/appstream/os/Packages/n/nodejs-libs-22.24.0-1.el10_3.ppc64le.rpm
     repoid: ubi-10-for-ppc64le-appstream-rpms
-    size: 21283686
-    checksum: sha256:e0c1203c5bd63863e5acc047363a2a71416c4f2248b2dc63929b476479297303
+    size: 21335073
+    checksum: sha256:20e5c97066224be921727d76c1e45c61668c7de32a2b4b16a0eb8178941a5b01
     name: nodejs-libs
-    evr: 1:22.23.5-1.el10_3
-    sourcerpm: nodejs22-22.23.5-1.el10_3.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/appstream/os/Packages/n/nodejs-npm-10.9.9-1.22.23.5.1.el10_3.ppc64le.rpm
+    evr: 1:22.24.0-1.el10_3
+    sourcerpm: nodejs22-22.24.0-1.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/appstream/os/Packages/n/nodejs-npm-10.9.9-1.22.24.0.1.el10_3.ppc64le.rpm
     repoid: ubi-10-for-ppc64le-appstream-rpms
-    size: 2630819
-    checksum: sha256:fc98f2a7e83438fe2b7651adf4fd36a30b8506ca73e0c887ce0d6abcc581f5e0
+    size: 2630619
+    checksum: sha256:326c67cf4b1d596dd51994b4293c6cf6c42e4887c81b8b9754169d44eb9ad58d
     name: nodejs-npm
-    evr: 1:10.9.9-1.22.23.5.1.el10_3
-    sourcerpm: nodejs22-22.23.5-1.el10_3.src.rpm
+    evr: 1:10.9.9-1.22.24.0.1.el10_3
+    sourcerpm: nodejs22-22.24.0-1.el10_3.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/appstream/os/Packages/o/openssl-devel-3.5.10-1.el10_3.ppc64le.rpm
     repoid: ubi-10-for-ppc64le-appstream-rpms
     size: 4457295
@@ -2449,12 +2449,12 @@ arches:
     checksum: sha256:135fd5b51dddfc10debd57e1b818df5e852e073b4840c47e269a396a831f52c9
     name: llvm
     evr: 22.1.8-1.el10
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/appstream/source/SRPMS/Packages/n/nodejs22-22.23.5-1.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/appstream/source/SRPMS/Packages/n/nodejs22-22.24.0-1.el10_3.src.rpm
     repoid: ubi-10-for-ppc64le-appstream-source-rpms
-    size: 95564622
-    checksum: sha256:4f264f8b2b181ba3f94dd317bf8dab5feecb5a1231feefaab36e07550ae2f42f
+    size: 98456410
+    checksum: sha256:58fdfd6fc97bffca79f3f60ddfb919dfe1f2c574ff7e2a46addf5be356370650
     name: nodejs22
-    evr: 1:22.23.5-1.el10_3
+    evr: 1:22.24.0-1.el10_3
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/appstream/source/SRPMS/Packages/p/perl-5.40.2-515.el10_2.src.rpm
     repoid: ubi-10-for-ppc64le-appstream-source-rpms
     size: 14309759
@@ -2713,12 +2713,12 @@ arches:
     checksum: sha256:245174acca5e854ce75e50d6af712616372ec72d406913eaca635d7d759cc1ad
     name: gcc
     evr: 14.4.1-5.el10_3
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/baseos/source/SRPMS/Packages/g/glibc-2.39-147.el10_3.2.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/baseos/source/SRPMS/Packages/g/glibc-2.39-147.el10_3.3.src.rpm
     repoid: ubi-10-for-ppc64le-baseos-source-rpms
-    size: 21760665
-    checksum: sha256:40803750eb88f5d1f49561f58cbe1be40086ae08d87375ee05007ec398451497
+    size: 21761905
+    checksum: sha256:4935a7a0cfdfff2709627ee161734e44c51f412909faeca079e5316f8349a532
     name: glibc
-    evr: 2.39-147.el10_3.2
+    evr: 2.39-147.el10_3.3
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/baseos/source/SRPMS/Packages/g/groff-1.23.0-10.el10.src.rpm
     repoid: ubi-10-for-ppc64le-baseos-source-rpms
     size: 7488146
@@ -2985,20 +2985,20 @@ arches:
     name: git-core-doc
     evr: 2.52.1-1.el10_3
     sourcerpm: git-2.52.1-1.el10_3.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/g/glibc-devel-2.39-147.el10_3.2.s390x.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/g/glibc-devel-2.39-147.el10_3.3.s390x.rpm
     repoid: ubi-10-for-s390x-appstream-rpms
-    size: 599969
-    checksum: sha256:675ae4f3c4c63a6f67782d4a41c645c379037ecba26f8a5dfa9f2b7db72ed327
+    size: 600018
+    checksum: sha256:5ccbef656eace0fd047ccbb2f185a2840639c7a22a605dcd9b1e5faae4218fed
     name: glibc-devel
-    evr: 2.39-147.el10_3.2
-    sourcerpm: glibc-2.39-147.el10_3.2.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/k/kernel-headers-6.12.0-264.25.1.el10_3.s390x.rpm
+    evr: 2.39-147.el10_3.3
+    sourcerpm: glibc-2.39-147.el10_3.3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/k/kernel-headers-6.12.0-264.28.1.el10_3.s390x.rpm
     repoid: ubi-10-for-s390x-appstream-rpms
-    size: 3614965
-    checksum: sha256:bab89838c9ba675de0b82541e26892a4fef707f3d16aa6fd53af1f1493be6ed8
+    size: 3677053
+    checksum: sha256:a1ffcb34fbcf2cdcdb2e23ee120d31ae085134ebf92be7244a71fe363362218c
     name: kernel-headers
-    evr: 6.12.0-264.25.1.el10_3
-    sourcerpm: kernel-6.12.0-264.25.1.el10_3.src.rpm
+    evr: 6.12.0-264.28.1.el10_3
+    sourcerpm: kernel-6.12.0-264.28.1.el10_3.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/l/libasan-14.4.1-5.el10_3.s390x.rpm
     repoid: ubi-10-for-s390x-appstream-rpms
     size: 570049
@@ -3118,41 +3118,41 @@ arches:
     name: ncurses-devel
     evr: 6.4-15.20240127.el10_1
     sourcerpm: ncurses-6.4-15.20240127.el10_1.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/n/nodejs-22.23.5-1.el10_3.s390x.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/n/nodejs-22.24.0-1.el10_3.s390x.rpm
     repoid: ubi-10-for-s390x-appstream-rpms
-    size: 60086
-    checksum: sha256:58b40242df3b8f4ef91e37ce627c44dc61586657ab2e75ce29d5b2aa3577f4a7
+    size: 60302
+    checksum: sha256:c48f5ddc23b4430e1cc3060f05cbfaae0f5e40171c94dd250a4cc807a421cba5
     name: nodejs
-    evr: 1:22.23.5-1.el10_3
-    sourcerpm: nodejs22-22.23.5-1.el10_3.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/n/nodejs-docs-22.23.5-1.el10_3.noarch.rpm
+    evr: 1:22.24.0-1.el10_3
+    sourcerpm: nodejs22-22.24.0-1.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/n/nodejs-docs-22.24.0-1.el10_3.noarch.rpm
     repoid: ubi-10-for-s390x-appstream-rpms
-    size: 9717268
-    checksum: sha256:e5000d2c27c501ccf41b69c1a70b33554b1af6aa7b49a9d1ee1a10bff2ef9423
+    size: 9731730
+    checksum: sha256:a3d5734f3a42c9fc9adc739c974987d9c5389ab3d8d19e920c528592ac1a54d8
     name: nodejs-docs
-    evr: 1:22.23.5-1.el10_3
-    sourcerpm: nodejs22-22.23.5-1.el10_3.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/n/nodejs-full-i18n-22.23.5-1.el10_3.s390x.rpm
+    evr: 1:22.24.0-1.el10_3
+    sourcerpm: nodejs22-22.24.0-1.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/n/nodejs-full-i18n-22.24.0-1.el10_3.s390x.rpm
     repoid: ubi-10-for-s390x-appstream-rpms
-    size: 9284211
-    checksum: sha256:d7e32ab247aa90e334a9a102ab27563bb7fdeb0b7f896ee902b24f36d4c32beb
+    size: 9282112
+    checksum: sha256:163445ab849e4d94654a9a335d9dfaec197c0dee26afd8098efbc7ace340db1d
     name: nodejs-full-i18n
-    evr: 1:22.23.5-1.el10_3
-    sourcerpm: nodejs22-22.23.5-1.el10_3.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/n/nodejs-libs-22.23.5-1.el10_3.s390x.rpm
+    evr: 1:22.24.0-1.el10_3
+    sourcerpm: nodejs22-22.24.0-1.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/n/nodejs-libs-22.24.0-1.el10_3.s390x.rpm
     repoid: ubi-10-for-s390x-appstream-rpms
-    size: 21945629
-    checksum: sha256:23ecf2052acfebb0fe442f329648a15fc6b0a464595ebb6c7c4c9263158880d0
+    size: 22105558
+    checksum: sha256:7ab9b161f7cda0a21a0c483c99120f1aea9fb246cadaf4b87bf39a46e573fdbf
     name: nodejs-libs
-    evr: 1:22.23.5-1.el10_3
-    sourcerpm: nodejs22-22.23.5-1.el10_3.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/n/nodejs-npm-10.9.9-1.22.23.5.1.el10_3.s390x.rpm
+    evr: 1:22.24.0-1.el10_3
+    sourcerpm: nodejs22-22.24.0-1.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/n/nodejs-npm-10.9.9-1.22.24.0.1.el10_3.s390x.rpm
     repoid: ubi-10-for-s390x-appstream-rpms
-    size: 2630811
-    checksum: sha256:b7236daaede6f73bd2bf88d7428eaf0fe35778fc22f5bd43acd383c908ab7072
+    size: 2630611
+    checksum: sha256:f99fb1361e21cf3e13777efa936514a130b730f0e14a4e74f36cca9c45e97409
     name: nodejs-npm
-    evr: 1:10.9.9-1.22.23.5.1.el10_3
-    sourcerpm: nodejs22-22.23.5-1.el10_3.src.rpm
+    evr: 1:10.9.9-1.22.24.0.1.el10_3
+    sourcerpm: nodejs22-22.24.0-1.el10_3.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/o/openssl-devel-3.5.10-1.el10_3.s390x.rpm
     repoid: ubi-10-for-s390x-appstream-rpms
     size: 4458344
@@ -3845,12 +3845,12 @@ arches:
     checksum: sha256:135fd5b51dddfc10debd57e1b818df5e852e073b4840c47e269a396a831f52c9
     name: llvm
     evr: 22.1.8-1.el10
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/source/SRPMS/Packages/n/nodejs22-22.23.5-1.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/source/SRPMS/Packages/n/nodejs22-22.24.0-1.el10_3.src.rpm
     repoid: ubi-10-for-s390x-appstream-source-rpms
-    size: 95564622
-    checksum: sha256:4f264f8b2b181ba3f94dd317bf8dab5feecb5a1231feefaab36e07550ae2f42f
+    size: 98456410
+    checksum: sha256:58fdfd6fc97bffca79f3f60ddfb919dfe1f2c574ff7e2a46addf5be356370650
     name: nodejs22
-    evr: 1:22.23.5-1.el10_3
+    evr: 1:22.24.0-1.el10_3
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/source/SRPMS/Packages/p/perl-5.40.2-515.el10_2.src.rpm
     repoid: ubi-10-for-s390x-appstream-source-rpms
     size: 14309759
@@ -4109,12 +4109,12 @@ arches:
     checksum: sha256:245174acca5e854ce75e50d6af712616372ec72d406913eaca635d7d759cc1ad
     name: gcc
     evr: 14.4.1-5.el10_3
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/source/SRPMS/Packages/g/glibc-2.39-147.el10_3.2.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/source/SRPMS/Packages/g/glibc-2.39-147.el10_3.3.src.rpm
     repoid: ubi-10-for-s390x-baseos-source-rpms
-    size: 21760665
-    checksum: sha256:40803750eb88f5d1f49561f58cbe1be40086ae08d87375ee05007ec398451497
+    size: 21761905
+    checksum: sha256:4935a7a0cfdfff2709627ee161734e44c51f412909faeca079e5316f8349a532
     name: glibc
-    evr: 2.39-147.el10_3.2
+    evr: 2.39-147.el10_3.3
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/source/SRPMS/Packages/g/groff-1.23.0-10.el10.src.rpm
     repoid: ubi-10-for-s390x-baseos-source-rpms
     size: 7488146
@@ -4381,20 +4381,20 @@ arches:
     name: git-core-doc
     evr: 2.52.1-1.el10_3
     sourcerpm: git-2.52.1-1.el10_3.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/g/glibc-devel-2.39-147.el10_3.2.x86_64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/g/glibc-devel-2.39-147.el10_3.3.x86_64.rpm
     repoid: ubi-10-for-x86_64-appstream-rpms
-    size: 602640
-    checksum: sha256:ce639eb80162f3ffe48fabceee96b51c7d4c968b9e110e3d8555a7d3b440f27a
+    size: 602688
+    checksum: sha256:273c0126b1aea6f75cff534620127e0954657fa0dfd0a971e0d8c1e9c4758086
     name: glibc-devel
-    evr: 2.39-147.el10_3.2
-    sourcerpm: glibc-2.39-147.el10_3.2.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/k/kernel-headers-6.12.0-264.25.1.el10_3.x86_64.rpm
+    evr: 2.39-147.el10_3.3
+    sourcerpm: glibc-2.39-147.el10_3.3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/k/kernel-headers-6.12.0-264.28.1.el10_3.x86_64.rpm
     repoid: ubi-10-for-x86_64-appstream-rpms
-    size: 3624289
-    checksum: sha256:2faa9973b287eee3a1fe471fffbcfdadc0a4c0daba3a274b42f32ade855724f0
+    size: 3686421
+    checksum: sha256:c4f5857a221f633a021baa2fe38248c23f7fb22dddb565a80a515e3dfc2991be
     name: kernel-headers
-    evr: 6.12.0-264.25.1.el10_3
-    sourcerpm: kernel-6.12.0-264.25.1.el10_3.src.rpm
+    evr: 6.12.0-264.28.1.el10_3
+    sourcerpm: kernel-6.12.0-264.28.1.el10_3.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/l/libedit-devel-3.1-52.20230828cvs.el10.x86_64.rpm
     repoid: ubi-10-for-x86_64-appstream-rpms
     size: 53585
@@ -4514,41 +4514,41 @@ arches:
     name: ncurses-devel
     evr: 6.4-15.20240127.el10_1
     sourcerpm: ncurses-6.4-15.20240127.el10_1.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/n/nodejs-22.23.5-1.el10_3.x86_64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/n/nodejs-22.24.0-1.el10_3.x86_64.rpm
     repoid: ubi-10-for-x86_64-appstream-rpms
-    size: 60574
-    checksum: sha256:0e463fd39d241c70a54b9df4935aa177b9f6f13a80b8220e8aa60c5712d6cfa8
+    size: 60724
+    checksum: sha256:ffb69e58f50df44179a8338fb57f9a31c5604d41c078b0a735b7bef78f5b5542
     name: nodejs
-    evr: 1:22.23.5-1.el10_3
-    sourcerpm: nodejs22-22.23.5-1.el10_3.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/n/nodejs-docs-22.23.5-1.el10_3.noarch.rpm
+    evr: 1:22.24.0-1.el10_3
+    sourcerpm: nodejs22-22.24.0-1.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/n/nodejs-docs-22.24.0-1.el10_3.noarch.rpm
     repoid: ubi-10-for-x86_64-appstream-rpms
-    size: 9717268
-    checksum: sha256:e5000d2c27c501ccf41b69c1a70b33554b1af6aa7b49a9d1ee1a10bff2ef9423
+    size: 9731730
+    checksum: sha256:a3d5734f3a42c9fc9adc739c974987d9c5389ab3d8d19e920c528592ac1a54d8
     name: nodejs-docs
-    evr: 1:22.23.5-1.el10_3
-    sourcerpm: nodejs22-22.23.5-1.el10_3.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/n/nodejs-full-i18n-22.23.5-1.el10_3.x86_64.rpm
+    evr: 1:22.24.0-1.el10_3
+    sourcerpm: nodejs22-22.24.0-1.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/n/nodejs-full-i18n-22.24.0-1.el10_3.x86_64.rpm
     repoid: ubi-10-for-x86_64-appstream-rpms
-    size: 9305427
-    checksum: sha256:414dc7587baf7addf04b933dfdbe2fdf7733ea793290b9b4ff2ba91315469722
+    size: 9305261
+    checksum: sha256:33d0b199b2f2283386f94c86e730dabd09a248bc7231039c71c0b03486ec9292
     name: nodejs-full-i18n
-    evr: 1:22.23.5-1.el10_3
-    sourcerpm: nodejs22-22.23.5-1.el10_3.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/n/nodejs-libs-22.23.5-1.el10_3.x86_64.rpm
+    evr: 1:22.24.0-1.el10_3
+    sourcerpm: nodejs22-22.24.0-1.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/n/nodejs-libs-22.24.0-1.el10_3.x86_64.rpm
     repoid: ubi-10-for-x86_64-appstream-rpms
-    size: 20713249
-    checksum: sha256:af1d15f3d948e9370e28c15821d3e5dd143c69067dc3439137efd7ef2dfba231
+    size: 20849567
+    checksum: sha256:c7c219bdc006a15f92db17e177d596e7f55beb064b5d1b5583a6495c583c8a0b
     name: nodejs-libs
-    evr: 1:22.23.5-1.el10_3
-    sourcerpm: nodejs22-22.23.5-1.el10_3.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/n/nodejs-npm-10.9.9-1.22.23.5.1.el10_3.x86_64.rpm
+    evr: 1:22.24.0-1.el10_3
+    sourcerpm: nodejs22-22.24.0-1.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/n/nodejs-npm-10.9.9-1.22.24.0.1.el10_3.x86_64.rpm
     repoid: ubi-10-for-x86_64-appstream-rpms
-    size: 2630855
-    checksum: sha256:609349e4acaacc6736f6f32264207fc57fad2a16aeb40a4fa3dba79980bdb11e
+    size: 2630655
+    checksum: sha256:108fcb75b66b957735ed0b3e3b121c3e0f096b7a78c1a4538f32ba29d100ecd3
     name: nodejs-npm
-    evr: 1:10.9.9-1.22.23.5.1.el10_3
-    sourcerpm: nodejs22-22.23.5-1.el10_3.src.rpm
+    evr: 1:10.9.9-1.22.24.0.1.el10_3
+    sourcerpm: nodejs22-22.24.0-1.el10_3.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/o/openssl-devel-3.5.10-1.el10_3.x86_64.rpm
     repoid: ubi-10-for-x86_64-appstream-rpms
     size: 4458177
@@ -5241,12 +5241,12 @@ arches:
     checksum: sha256:135fd5b51dddfc10debd57e1b818df5e852e073b4840c47e269a396a831f52c9
     name: llvm
     evr: 22.1.8-1.el10
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/n/nodejs22-22.23.5-1.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/n/nodejs22-22.24.0-1.el10_3.src.rpm
     repoid: ubi-10-for-x86_64-appstream-source-rpms
-    size: 95564622
-    checksum: sha256:4f264f8b2b181ba3f94dd317bf8dab5feecb5a1231feefaab36e07550ae2f42f
+    size: 98456410
+    checksum: sha256:58fdfd6fc97bffca79f3f60ddfb919dfe1f2c574ff7e2a46addf5be356370650
     name: nodejs22
-    evr: 1:22.23.5-1.el10_3
+    evr: 1:22.24.0-1.el10_3
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-5.40.2-515.el10_2.src.rpm
     repoid: ubi-10-for-x86_64-appstream-source-rpms
     size: 14309759
@@ -5505,12 +5505,12 @@ arches:
     checksum: sha256:245174acca5e854ce75e50d6af712616372ec72d406913eaca635d7d759cc1ad
     name: gcc
     evr: 14.4.1-5.el10_3
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/g/glibc-2.39-147.el10_3.2.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/g/glibc-2.39-147.el10_3.3.src.rpm
     repoid: ubi-10-for-x86_64-baseos-source-rpms
-    size: 21760665
-    checksum: sha256:40803750eb88f5d1f49561f58cbe1be40086ae08d87375ee05007ec398451497
+    size: 21761905
+    checksum: sha256:4935a7a0cfdfff2709627ee161734e44c51f412909faeca079e5316f8349a532
     name: glibc
-    evr: 2.39-147.el10_3.2
+    evr: 2.39-147.el10_3.3
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/g/groff-1.23.0-10.el10.src.rpm
     repoid: ubi-10-for-x86_64-baseos-source-rpms
     size: 7488146
